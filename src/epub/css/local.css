@@ -78,7 +78,7 @@ figure{
 	margin: .5em;
 }
 
-@supports((display: flex) and (transform: rotate(270deg))){
+@supports((display: flex) and (transform: rotate(270deg))) and (transform: rotate(90deg)){
 	#chapter-68 figure > div{
 		display: flex;
 		flex-direction: row;
