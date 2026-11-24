@@ -56,7 +56,7 @@
 		<dc:source>https://archive.org/details/acv6910.0001.001.umich.edu</dc:source>
 		<dc:source>https://archive.org/details/acv6910.0001.002.umich.edu</dc:source>
 		<dc:source>https://archive.org/details/in.ernet.dli.2015.261234</dc:source>
-		<meta property="schema:wordCount">164102</meta>
+		<meta property="schema:wordCount">164100</meta>
 		<meta property="schema:educationalLevel">64.64</meta>
 		<link href="https://en.wikipedia.org/wiki/Roughing_It" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
